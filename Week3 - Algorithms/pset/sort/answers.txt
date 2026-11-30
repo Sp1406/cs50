@@ -1,0 +1,11 @@
+sort1 uses: Bubble Sort
+
+How do you know?: It took 4.151s to sort random50000.txt, which was the slowest out of all the three. To further make sure, I ran both sort1 and sort3 on sorted50000.txt, where Bubble would perform better than selection, and it did sort it in 0.545s compared to sort3's 2.611s.
+
+sort2 uses: Merge Sort
+
+How do you know?: It took 0.463s to sort random50000.txt, by far the fastest.
+
+sort3 uses: Selection Sort
+
+How do you know?: It took 2.473s to sort random50000.txt, which was faster than sort1 but slower than sort2. To further make sure, I ran both sort1 and sort3 on sorted50000.txt, where Selection would perform worse than Bubble, and it did sort it in 2.611s compared to sort1's 0.545s.
